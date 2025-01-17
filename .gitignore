@@ -35,7 +35,6 @@ static/
 *.local
 
 # IDE and editor files
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -94,7 +93,6 @@ dmypy.json
 .pyre/
 
 # VS Code settings
-.vscode/
 
 # Node modules (if using JavaScript/TypeScript in your project)
 node_modules/
@@ -105,3 +103,4 @@ node_modules/
 # Temporary files
 *.tmp
 *.temp
+config.bat
